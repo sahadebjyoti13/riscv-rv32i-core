@@ -49,7 +49,7 @@ module riscv_single_cycle (
     );
 
     // Register File
-    reg_file u_reg_file (
+    reg_file #(.BYPASS(1'b0)) u_reg_file (
         .clk      (clk),
         .rst_n    (rst_n),
         .we       (reg_write),
